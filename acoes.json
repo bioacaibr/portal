@@ -1,0 +1,59 @@
+[
+  {
+    "id": "bio-social",
+    "titulo": "BIO+SOCIAL",
+    "descricao": "Saúde, assistência humanitária e bem-estar",
+    "pagina": 7,
+    "qr": "qr/bio-social.png"
+  },
+  {
+    "id": "morar-bem",
+    "titulo": "Morar Bem",
+    "descricao": "Melhoria habitacional ribeirinha",
+    "pagina": 18,
+    "qr": "qr/morar-bem.png"
+  },
+  {
+    "id": "choveu-rocado",
+    "titulo": "Choveu no Meu Roçado",
+    "descricao": "Produção de alimentos e agricultura familiar",
+    "pagina": 23,
+    "qr": "qr/choveu-rocado.png"
+  },
+  {
+    "id": "compartilhando-sonhos",
+    "titulo": "Compartilhando Sonhos",
+    "descricao": "Incentivo e apoio a iniciativas comunitárias",
+    "pagina": 24,
+    "qr": "qr/compartilhando-sonhos.png"
+  },
+  {
+    "id": "judo-floresta",
+    "titulo": "Judô na Floresta",
+    "descricao": "Esporte e oportunidades para crianças e jovens",
+    "pagina": 27,
+    "qr": "qr/judo-floresta.png"
+  },
+  {
+    "id": "atletas",
+    "titulo": "Incentivo aos Atletas",
+    "descricao": "Apoio a atletas e eventos locais",
+    "pagina": 29,
+    "qr": "qr/atletas.png"
+  },
+  {
+    "id": "bio-recicla",
+    "titulo": "BIO+RECICLA",
+    "descricao": "Coleta, reciclagem e gestão de resíduos",
+    "pagina": 37,
+    "qr": "qr/bio-recicla.png"
+  },
+  {
+    "id": "plante-uma-semente",
+    "titulo": "Plante uma Semente",
+    "descricao": "Apoie o plantio e o cuidado de espécies nativas, fortalecendo a regeneração da floresta amazônica.",
+    "pagina": null,
+    "qr": "qr/plante-uma-semente.png",
+    "imagem": "https://commons.wikimedia.org/wiki/Special:FilePath/Seedling%20in%20soil.jpg?width=960"
+  }
+]
