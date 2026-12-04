@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="ja">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <meta content="#46183d" name="theme-color"/>
+  <meta content="アマパー生物多様性食品協同組合 BIO+AÇAÍ" name="description"/>
+  <link href="../manifest.webmanifest" rel="manifest"/>
+  <link href="../icon-192.png" rel="icon"/>
+  <link href="../style.css" rel="stylesheet"/>
+  <link href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" rel="stylesheet"/>
+  <title>組織紹介 | BIO+AÇAÍ</title>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="index.ja.html"><img alt="BIO+AÇAÍ" src="../assets/bioacai-logo.png"/><span>AMAZÔNIA<br/>SAPORAMA</span></a>
+    <nav aria-label="メインメニュー">
+      <a href="institucional.ja.html">組織紹介</a>
+      <a href="projetos.ja.html">プロジェクト</a>
+      <a href="https://www.bioacaiap.com.br/">製品</a>
+      <a href="esg.ja.html">ESG</a>
+      <a href="noticias.ja.html">ニュース</a>
+      <a href="contato.ja.html">お問い合わせ</a>
+      <a href="governanca.ja.html">ガバナンス</a>
+      <a href="certificacoes.ja.html">インパクトと認証</a>
+    </nav>
+    <label class="lang">言語
+      <select id="language">
+        <option value="pt">Português</option>
+        <option value="es">Español</option>
+        <option value="fr">Français</option>
+        <option value="en">English</option>
+        <option value="de">Deutsch</option>
+        <option value="zh-CN">中文</option>
+        <option value="ja">日本語</option>
+        <option value="ar">العربية</option>
+      </select>
+    </label>
+  </header>
+  <main>
+    <section>
+      <div class="wrap">
+        <h1>BIO+AÇAÍについて</h1>
+        <p class="lead">アマパー生物多様性食品協同組合</p>
+        <img alt="アサイーの森" class="widephoto" src="../assets/hero-acaizeiro.jpg"/>
+        <h2>私たちについて・沿革</h2>
+        <p>2009年、アマパー州の採集家族によって設立された協同組合です。森林と家族農業を大切にしながら、アマゾンの生物多様性から生まれる食品を加工・販売しています。</p>
+        <div class="grid">
+          <article class="panel">
+            <h3>使命</h3>
+            <p>高品質で追跡可能なアサイーやアマゾン産食品を生産し、伝統的なコミュニティを尊重します。</p>
+          </article>
+          <article class="panel">
+            <h3>ビジョン</h3>
+            <p>品質と社会・環境への好影響を備えた、持続可能なアマゾン産製品の世界的なリーダーを目指します。</p>
+          </article>
+          <article class="panel">
+            <h3>価値観と文化</h3>
+            <p>持続可能性、協同組合主義、品質、世界への貢献。民主的な運営と連帯経済を大切にします。</p>
+          </article>
+        </div>
+        <h2 id="atuacao">活動地域</h2>
+        <p>天然資源の採集、森林管理、加工、販売を行っています。工場はマカパにあり、アマパー州の伝統的なコミュニティと連携しています。</p>
+        <div class="location-map-layout">
+          <aside class="location-map-legend" aria-labelledby="locations-legend-title">
+            <h3 id="locations-legend-title"></h3>
+            <p class="small" id="locations-instructions"></p>
+            <ul id="locations-list"></ul>
+          </aside>
+          <div>
+            <div class="locations-map" id="locations-map"></div>
+            <p class="small location-map-error" id="locations-map-error" role="status"></p>
+          </div>
+        </div>
+        <h2>ガバナンス</h2>
+        <p>現在の理事会の構成をご覧ください。</p>
+        <p><a href="acervo.ja.html">47ページの歴史資料</a> · <a href="certificacoes.ja.html">認証</a></p>
+        <p class="small">出典：<a href="https://copbiomaisacai.com/institucional">公式サイト</a>および<a href="https://copbiomaisacai.com/cooperativa">協同組合モデル</a>。</p>
+      </div>
+    </section>
+    <section>
+      <div class="wrap">
+        <h2>協同組合の7つの原則</h2>
+        <div class="grid">
+          <article class="panel"><span class="initial">01</span><h3>自発的で開かれた組合員制</h3><p>定款に基づき、誰もが参加できます。</p></article>
+          <article class="panel"><span class="initial">02</span><h3>民主的な運営</h3><p>組合員による共同の意思決定を行います。</p></article>
+          <article class="panel"><span class="initial">03</span><h3>組合員の経済的参加</h3><p>協同組合の規則に従って成果を分かち合います。</p></article>
+          <article class="panel"><span class="initial">04</span><h3>自治と自立</h3><p>自主運営と共同責任を重視します。</p></article>
+          <article class="panel"><span class="initial">05</span><h3>教育・研修・情報提供</h3><p>地域に根ざした研修と知識の共有を進めます。</p></article>
+          <article class="panel"><span class="initial">06</span><h3>協同組合間の協同</h3><p>組織間の協力を促進します。</p></article>
+          <article class="panel"><span class="initial">07</span><h3>地域社会への貢献</h3><p>地域の持続可能な発展に取り組みます。</p></article>
+        </div>
+        <a class="btn" href="governanca.ja.html">ガバナンスについて</a>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap">
+      <strong>BIO+AÇAÍ · AMAZÔNIA SAPORAMA</strong>
+      <p>アマパー生物多様性食品協同組合 · CNPJ 10.725.924/0001-09</p>
+      <a href="lgpd.ja.html">プライバシーと個人情報保護</a> ·
+      <a href="etica.ja.html">倫理規定</a> ·
+      <a href="transparencia.ja.html">透明性</a> ·
+      <a href="contato.ja.html">お問い合わせ</a>
+    </div>
+    <div class="wrap">
+      <img alt="ポータルのQRコード" height="90" src="../qr/portal.png" width="90"/>
+      <p>https://bioacaibr.github.io/portal/</p>
+    </div>
+  </footer>
+  <script defer="" src="../app.js"></script>
+  <script defer="" src="../i18n.js"></script>
+  <script defer="" src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script defer="" src="../assets/localities-map.js"></script>
+</body>
+</html>
